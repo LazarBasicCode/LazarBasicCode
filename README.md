@@ -1,4 +1,4 @@
 ## Github Statistics
 
-![LazarBasicCode's Github stats](https://vercel.app)
+<img src="https://vercel.app" alt="LazarBasicCode's Github Stats">
 ![Top Langs](https://vercel.app)
