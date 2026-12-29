@@ -23,12 +23,11 @@ Saya **Lazar**, developer yang suka membuat sesuatu yang benar-benar bisa dipaka
 
 ```yaml
 nama      : Lazar            # GitHub: @LazarBasicCode
-fokus     : Backend · REST API · Otomatisasi
-bahasa    : JavaScript (Node.js)
-database  : MongoDB
-sedang    : Membangun REST API + dashboard admin
+fokus     : Backend · Keamanan · Otomatisasi
+bahasa    : Node Js · Laravel · React · Php
+database  : MongoDB · MySql
 belajar   : Keamanan API, deployment, dan arsitektur yang rapi
-tujuan    : Membuat API yang cepat, aman, dan mudah dipakai
+tujuan    : Web Development · Cyber Security
 ```
 
 <!-- Mau menambah info pribadi? Hapus tanda komentar dan isi:
