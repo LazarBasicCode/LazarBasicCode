@@ -19,10 +19,10 @@
 
 ## 👨‍💻 Tentang Saya
 
-Saya **Lazar**, developer yang suka membuat sesuatu yang benar-benar bisa dipakai orang lain. Fokus saya sekarang ada di **backend**: membangun REST API, mengelola data pengguna dan API key, dan menyambungkannya ke bot WhatsApp.
+Saya **Fio Firmansyah**, developer yang suka membuat sesuatu yang benar-benar bisa dipakai orang lain. Fokus saya sekarang ada di **backend**: membangun REST API, mengelola data pengguna dan API key, dan menyambungkannya ke bot WhatsApp.
 
 ```yaml
-nama      : Lazar            # GitHub: @LazarBasicCode
+nama      : Fio Firmansyah            # GitHub: @LazarBasicCode
 fokus     : Backend · REST API · Otomatisasi
 bahasa    : JavaScript (Node.js)
 database  : MongoDB
