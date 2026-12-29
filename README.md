@@ -31,9 +31,8 @@ tujuan    : Web Development · Cyber Security
 ```
 
 <!-- Mau menambah info pribadi? Hapus tanda komentar dan isi:
-- 📍 Lokasi: Indonesia
-- 📫 Kontak: email / Telegram / Instagram
-- 🎓 Pendidikan / pekerjaan
+- 📍 Lokasi: Jawa Timur
+- 🎓 Pendidikan: SMK NASIONAL MALANG
 -->
 
 <br/>
