@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=LazarBasicCode&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=REST%20API%20%E2%80%A2%20Bot%20WhatsApp%20%E2%80%A2%20Web%20Developer&descAlignY=58&descSize=18" alt="header" />
 
 <a href="https://github.com/LazarBasicCode">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Lazar+%F0%9F%91%8B;Membangun+REST+API+dengan+Node.js+%26+Express;Suka+otomatisasi+dan+bot+WhatsApp;Terus+belajar%2C+terus+membangun+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Fio+%F0%9F%91%8B;Membangun+REST+API+dengan+Node.js+%26+Express;Suka+otomatisasi+dan+bot+WhatsApp;Terus+belajar%2C+terus+membangun+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
