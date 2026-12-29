@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=LazarBasicCode&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=REST%20API%20%E2%80%A2%20Bot%20WhatsApp%20%E2%80%A2%20Web%20Developer&descAlignY=58&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=LazarBasicCode&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=REST%20API%20%E2%80%A2%20Bot%20WhatsApp%20%E2%80%A2%20Web%20Developer&descAlignY=58&descSize=18" alt="header" />
 
 <a href="https://github.com/LazarBasicCode">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Halo%2C+aku+Lazar+%F0%9F%91%8B;Membangun+REST+API+dengan+Node.js+%26+Express;Suka+otomatisasi+dan+bot+WhatsApp;Terus+belajar%2C+terus+membangun+%F0%9F%9A%80" alt="Typing SVG" />
@@ -19,10 +19,10 @@
 
 ## 👨‍💻 Tentang Saya
 
-Saya **Fio Firmansyah**, developer yang suka membuat sesuatu yang benar-benar bisa dipakai orang lain. Fokus saya sekarang ada di **backend**: membangun REST API, mengelola data pengguna dan API key, dan menyambungkannya ke bot WhatsApp.
+Saya **Lazar**, developer yang suka membuat sesuatu yang benar-benar bisa dipakai orang lain. Fokus saya sekarang ada di **backend**: membangun REST API, mengelola data pengguna dan API key, dan menyambungkannya ke bot WhatsApp.
 
 ```yaml
-nama      : Fio Firmansyah            # GitHub: @LazarBasicCode
+nama      : Lazar            # GitHub: @LazarBasicCode
 fokus     : Backend · REST API · Otomatisasi
 bahasa    : JavaScript (Node.js)
 database  : MongoDB
@@ -97,11 +97,17 @@ tujuan    : Membuat API yang cepat, aman, dan mudah dipakai
 
 <br/>
 
-## 🏆 Trofi
+## 🏆 Pencapaian
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=LazarBasicCode&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
+<img src="https://img.shields.io/github/stars/LazarBasicCode?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=fe428e&labelColor=141321" alt="Total stars" />
+<img src="https://img.shields.io/github/followers/LazarBasicCode?style=for-the-badge&logo=github&label=FOLLOWERS&color=a9fef7&labelColor=141321" alt="Followers" />
+<img src="https://img.shields.io/github/commit-activity/y/LazarBasicCode/RestFour?style=for-the-badge&logo=git&logoColor=white&label=COMMITS%20RESTFOUR&color=fe428e&labelColor=141321" alt="Commits" />
+<br/>
+<img src="https://img.shields.io/github/languages/top/LazarBasicCode/RestFour?style=for-the-badge&logo=javascript&logoColor=F7DF1E&label=BAHASA%20UTAMA&color=a9fef7&labelColor=141321" alt="Top language" />
+<img src="https://img.shields.io/github/repo-size/LazarBasicCode/RestFour?style=for-the-badge&logo=github&label=UKURAN%20RESTFOUR&color=fe428e&labelColor=141321" alt="Repo size" />
+<img src="https://img.shields.io/github/last-commit/LazarBasicCode/RestFour?style=for-the-badge&logo=github&label=UPDATE%20TERAKHIR&color=a9fef7&labelColor=141321" alt="Last commit" />
 
 </div>
 
@@ -112,6 +118,11 @@ tujuan    : Membuat API yang cepat, aman, dan mudah dipakai
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=LazarBasicCode&bg_color=141321&color=a9fef7&line=fe428e&point=ffffff&area=true&area_color=fe428e&hide_border=true" alt="Activity Graph" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/LazarBasicCode/LazarBasicCode/output/github-snake-dark.svg" alt="Snake animation" />
+
 
 </div>
 
